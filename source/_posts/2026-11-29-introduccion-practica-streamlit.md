@@ -13,11 +13,15 @@ Donde: [Puerta Innovación](https://maps.app.goo.gl/EYMvjtnWvW644doWA) Calle de 
 
 **[Inscripción](https://docs.google.com/forms/d/e/1FAIpQLSedI337S5HTR355v73wDNNEtjfB39QNAJYehbnh2Gm0erLllg/viewform?usp=publish-editor)**
 
-En esta charla descubriremos Streamlit, un framework de Python que permite crear aplicaciones web interactivas sin necesidad de tener conocimientos de desarrollo frontend. Veremos por qué resulta tan interesante para transformar pequeños scripts en herramientas que cualquiera puede utilizar desde un navegador y conoceremos sus principales posibilidades a través de varios ejemplos prácticos.
+¿Y si pudiéramos crear aplicaciones web utilizando únicamente Python?
 
-Durante la sesión construiremos diferentes aplicaciones para descubrir lo sencillo que resulta crear interfaces, recoger información de los usuarios, procesar datos y representarlos mediante gráficos. Finalmente, veremos cómo utilizar Streamlit Community Cloud para publicar nuestras aplicaciones, conectarlas con GitHub y compartirlas mediante una URL pública.
+Streamlit es un framework que permite convertir scripts de Python en aplicaciones web interactivas de una manera sorprendentemente sencilla. En esta charla descubriremos sus fundamentos y veremos cómo construir diferentes aplicaciones sin necesidad de tener conocimientos previos de desarrollo frontend.
 
-Una introducción práctica y accesible a una herramienta que permite convertir ideas y conocimientos de Python en aplicaciones web funcionales en muy poco tiempo.
+A través de varios ejemplos prácticos conoceremos sus componentes, cómo recoger información de los usuarios, representar datos mediante gráficos y crear pequeñas herramientas interactivas.
+
+Finalmente, veremos cómo publicar nuestras aplicaciones utilizando Streamlit Community Cloud, conectando nuestros proyectos con GitHub para desplegarlos y compartirlos mediante una URL pública.
+
+Una introducción práctica a una herramienta que permite transformar rápidamente ideas y código Python en aplicaciones que cualquiera puede utilizar desde un navegador.
 
 Ponente: [Oskar Calvo](https://www.drupal.org/u/oskar_calvo)
 
