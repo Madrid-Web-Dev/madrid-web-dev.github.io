@@ -15,7 +15,7 @@ Donde: [Puerta Innovación](https://maps.app.goo.gl/EYMvjtnWvW644doWA) Calle de 
 
 ¿Y si pudiéramos crear aplicaciones web utilizando únicamente Python?
 
-Streamlit es un framework que permite convertir scripts de Python en aplicaciones web interactivas de una manera sorprendentemente sencilla. En esta charla descubriremos sus fundamentos y veremos cómo construir diferentes aplicaciones sin necesidad de tener conocimientos previos de desarrollo frontend.
+[Streamlit](https://streamlit.io/) es un framework que permite convertir scripts de Python en aplicaciones web interactivas de una manera sorprendentemente sencilla. En esta charla descubriremos sus fundamentos y veremos cómo construir diferentes aplicaciones sin necesidad de tener conocimientos previos de desarrollo frontend.
 
 A través de varios ejemplos prácticos conoceremos sus componentes, cómo recoger información de los usuarios, representar datos mediante gráficos y crear pequeñas herramientas interactivas.
 
