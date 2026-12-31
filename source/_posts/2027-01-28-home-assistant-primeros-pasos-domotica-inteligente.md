@@ -1,5 +1,5 @@
 ---
-title: Home Assistant: primeros pasos en la domótica inteligente
+title: Home Assistant primeros pasos en la domótica inteligente
 categories:
     - Eventos
 
